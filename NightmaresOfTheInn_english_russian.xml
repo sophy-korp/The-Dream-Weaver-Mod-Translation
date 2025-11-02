@@ -1,0 +1,593 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>NightmaresOfTheInn.esp</Addon>
+    <Source>english</Source>
+    <Dest>russian</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0">
+      <EDID>InnDreamBed</EDID>
+      <REC>ACTI:FULL</REC>
+      <Source>Wilson&apos;s Bed</Source>
+      <Dest>Кровать Уилсона</Dest>
+    </String>
+    <String List="0">
+      <EDID>InnDreamBed</EDID>
+      <REC>ACTI:RNAM</REC>
+      <Source>Sleep</Source>
+      <Dest>Сон</Dest>
+    </String>
+    <String List="0">
+      <EDID>WakeUpBed</EDID>
+      <REC>ACTI:FULL</REC>
+      <Source>Bed</Source>
+      <Dest>Кровать</Dest>
+    </String>
+    <String List="0">
+      <EDID>WakeUpBed</EDID>
+      <REC>ACTI:RNAM</REC>
+      <Source>Wake Up</Source>
+      <Dest>Проснуться</Dest>
+    </String>
+    <String List="0">
+      <EDID>RobeOfNightmaresDRO</EDID>
+      <REC>ARMO:FULL</REC>
+      <Source>Robe of Nightmares</Source>
+      <Dest>Мантия кошмаров</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_HintToNextNote</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Come find me...</Source>
+      <Dest>Приди и найди меня...</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_NoteToWilson</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>To Wilson</Source>
+      <Dest>Уилсону</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_DreamDungeonBossChest</EDID>
+      <REC>CONT:FULL</REC>
+      <Source>Chest</Source>
+      <Dest>Сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_ObjectiveChest</EDID>
+      <REC>CONT:FULL</REC>
+      <Source>Chest</Source>
+      <Dest>Сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_CustomStrongBox</EDID>
+      <REC>CONT:FULL</REC>
+      <Source>Strong Box</Source>
+      <Dest>Сейф</Dest>
+    </String>
+    <String List="0">
+      <EDID>RiftenDoorLoadDUPLICATE002</EDID>
+      <REC>DOOR:FULL</REC>
+      <Source>Door</Source>
+      <Dest>Дверь</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_Toy_Drum</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Wilson&apos;s Drum</Source>
+      <Dest>Барабан Уилсона</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_Toy_Flute</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Wilson&apos;s Flute</Source>
+      <Dest>Флейта Уилсона</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_Toy_Lute</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Wilson&apos;s Lute</Source>
+      <Dest>Лютня Уилсона</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_DreamWeaver_Enemy</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Isouru the Dream Weaver</Source>
+      <Dest>Исоуру - ткач снов</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_DreamWeaver_Enemy</EDID>
+      <REC>NPC_:SHRT</REC>
+      <Source>Isouru</Source>
+      <Dest>Исоуру</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_Wilson</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Wilson</Source>
+      <Dest>Уилсон</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_Wilson</EDID>
+      <REC>NPC_:SHRT</REC>
+      <Source>Wilson</Source>
+      <Dest>Уилсон</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_DreamDungeonKey</EDID>
+      <REC>KEYM:FULL</REC>
+      <Source>Wilson&apos;s Key</Source>
+      <Dest>Ключ Уилсона</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_DreamDungeonBossKey</EDID>
+      <REC>KEYM:FULL</REC>
+      <Source>Frostbitten Key</Source>
+      <Dest>Замороженный ключ</Dest>
+    </String>
+    <String List="0">
+      <EDID>aaaMarkers</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Marker Storage Unit</Source>
+      <Dest>Контейнер для меток</Dest>
+    </String>
+    <String List="0">
+      <EDID>NightgateInnCellar</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Nightgate Inn Cellar</Source>
+      <Dest>Погреб гостиницы &quot;Найтгейт&quot;</Dest>
+    </String>
+    <String List="0">
+      <EDID>InnDreamDungeon</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Wilson&apos;s Nightmare</Source>
+      <Dest>Кошмар Уилсона</Dest>
+    </String>
+    <String List="0">
+      <EDID>NightgateInn</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Nightgate Inn</Source>
+      <Dest>Гстиница &quot;Найтгейт&quot;</Dest>
+    </String>
+    <String List="0">
+      <EDID>InnDreamDungeonFloor2</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Wilson&apos;s Nightmare - Deep Sleep</Source>
+      <Dest>Кошмар Уилсона - Глубокий сон</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_ToysTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Your toys?</Source>
+      <Dest>Твои игрушки?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_AgreeToHelp</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I can help you.</Source>
+      <Dest>Я могу помочь.</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_WhoAreYouTalkingAbout</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Who are you talking about?</Source>
+      <Dest>О ком ты говоришь?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_WhereAmITopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Where am I?</Source>
+      <Dest>Где я?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_OneToyTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I found one of your toys.</Source>
+      <Dest>Я нашел одну из твоих игрушек.</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_TwoToysTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I found two toys.</Source>
+      <Dest>Я нашел две игрушки.</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_ThreeToysTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I found all your toys.</Source>
+      <Dest>Я нашел все твои игрушки.</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest_FinalWordsTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>How can I leave?</Source>
+      <Dest>Как мне уйти отсюда?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>The Frostbitten Nightmare</Source>
+      <Dest>Замороженный кошмар</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="0" idMax="6">QUST:NNAM</REC>
+      <Source>Investigate the nightmare</Source>
+      <Dest>Исследовать кошмар</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="1" idMax="6">QUST:NNAM</REC>
+      <Source>Return the 3 toys to the chest</Source>
+      <Dest>Вернуть 3 игрушки в сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="2" idMax="6">QUST:NNAM</REC>
+      <Source>Return the 2 remaining toys to the chest</Source>
+      <Dest>Вернуть 2 оставшиеся игрушки в сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="3" idMax="6">QUST:NNAM</REC>
+      <Source>Return the last toy to the chest</Source>
+      <Dest>Вернуть последнюю игрушку в сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="4" idMax="6">QUST:NNAM</REC>
+      <Source>Report to Wilson</Source>
+      <Dest>Рассказать Уилсону</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="5" idMax="6">QUST:NNAM</REC>
+      <Source>Defeat your nightmare</Source>
+      <Dest>Победить свой кошмар</Dest>
+    </String>
+    <String List="0">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="6" idMax="6">QUST:NNAM</REC>
+      <Source>Wake up</Source>
+      <Dest>Проснуться</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_HintToNextNote</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&apos;$HandwrittenFont&apos;&gt;
+&lt;p&gt;
+West of Whiterun&apos;s golden sprawl,
+Beneath Greenspring&apos;s shaded fall,
+A house lies quiet, roof once bright-
+Waiting still in dying light.
+&lt;/p&gt;
+&lt;p align=&apos;center&apos;&gt;
+x -42673.41
+y 5228.01
+z -7092.18
+&lt;/p&gt;
+&lt;/font&gt;</Source>
+      <Dest>&lt;font face=&apos;$HandwrittenFont&apos;&gt;
+&lt;p&gt;
+К западу от Вайтрана
+На золотых лугах заря занимается рано.
+В тени стремительных потоков
+Стоит домишко одиноко.
+И пусть поблёкла крыша, он терпеливо ждёт,
+Что путник проходящий на огонёк зайдёт.
+&lt;/p&gt;
+&lt;p align=&apos;center&apos;&gt;
+x -42673.41
+y 5228.01
+z -7092.18
+&lt;/p&gt;
+&lt;/font&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_NoteToWilson</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font size=&apos;20&apos; face=&quot;$HandwrittenFont&quot;&gt;My dearest boy,
+
+Words can never express the pain I have felt since you disappeared into the night. I have spent every waking hour haunted by your memory. There are times where I can almost hear your voice, crying faintly through the screams of the blizzard.
+
+Here I remain, 3 years later, in the very same place that stole you from me. I try to warm the chilling agony with mead and wine, but nothing can ever repair the damage your disappearance has caused me.
+
+If you are still out there, somewhere in Skyrim, please return to me. If you have moved from this life to the next, I pray that you have found peace. I will not leave this desolate inn until I am reunited with you. Whether that be in life, or beyond the veil. 
+
+- Fultheim</Source>
+      <Dest>&lt;font size=&apos;20&apos; face=&quot;$HandwrittenFont&quot;&gt;Мой дорогой мальчик,
+
+Никакие слова не смогут выразить ту боль, что я ношу в сердце с той ночи, когда ты исчез. Каждый мой час бодрствования отравлен призраками нашей памяти. Порой мне чудится твой голос, едва слышный сквозь вой метели.
+
+Три года спустя, я всё ещё остаюсь здесь, в том самом месте, что отняло тебя у меня. Я пытаюсь согреть леденящую душу агонию медовухой и вином, но ничто не в силах исцелить рану, что оставило твоё исчезновение.
+
+Если ты ещё жив и бродишь где-то в Скайриме, умоляю — вернись ко мне. Если же твой дух отправился в мир иной, молюсь, чтобы ты обрёл покой. Я не покину эту глухую таверну, пока мы не воссоединимся. Если не при жизни, то после неё.
+
+— Фултхейм</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="0" idMax="6">QUST:CNAM</REC>
+      <Source>I fell asleep on a cold bed in the Nightgate Inn. I need to find a way to wake up and escape this nightmare.</Source>
+      <Dest>Я заснул на холодной кровати в гостинице &quot;Найтгейт&quot;. Мне нужно найти способ проснуться и избавиться от этого кошмара.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="1" idMax="6">QUST:CNAM</REC>
+      <Source>I met a mysterious child in my dream.  He asked me to find his 3 toys throughout this dreamscape and return them to his chest.</Source>
+      <Dest>В своем сне я встретил загадочного ребенка.  Он попросил меня найти три его игрушки в этом сновидении и вернуть их к нему в сундук.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="2" idMax="6">QUST:CNAM</REC>
+      <Source>I found and returned one of Wilson’s toys. There should be 2 others in this strange realm.</Source>
+      <Dest>Я нашел и вернул одну из игрушек Уилсона. В этом странном мире должны быть еще две его игрушки.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="3" idMax="6">QUST:CNAM</REC>
+      <Source>I returned two of Wilson’s toys. There’s only one left to find.</Source>
+      <Dest>Я вернул две игрушки Уилсона. Осталось найти последнюю.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="4" idMax="6">QUST:CNAM</REC>
+      <Source>I brought back all of Wilson’s missing toys. I should report back to him.</Source>
+      <Dest>Я вернул все игрушки, который Уилсон потерял. Нужно сказать ему.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="5" idMax="6">QUST:CNAM</REC>
+      <Source>Wilson opened a door to a deeper level of this dream. He spoke of a mysterious man, who haunts this realm. Defeating him might allow me to escape this nightmare.</Source>
+      <Dest>Уилсон открыл дверь на более глубокий уровень этого сна. Он рассказал о таинственном человеке, который обитает в этом мире. Победа над ним, возможно, позволит мне выбраться из этого кошмара.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DRO_InnNightmareQuest</EDID>
+      <REC id="6" idMax="6">QUST:CNAM</REC>
+      <Source>I defeated The Dreamweaver, or at least a nightmarish version of him. I have to wake up, and return to the real world.</Source>
+      <Dest>Я победил Ткача Снов, или, по крайней мере, его воплощение в этом кошмаре. Я должен проснуться и вернуться в реальный мир.</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010139C9]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>My toys... were around here...</Source>
+      <Dest>Мои игрушки... Они были где-то здесь...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010139C9]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>But... I lost them...</Source>
+      <Dest>Но... Я потерял их...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010139C9]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>Please... help me find them...</Source>
+      <Dest>Пожалуйста... Помоги мне их найти...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010139CB]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>If you find my toys... place them in the chest...</Source>
+      <Dest>Если найдешь мои игрушки... Положи их в сундук...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010139CB]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>This... should help you...</Source>
+      <Dest>Это... Должно помочь тебе...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010139CB]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>Thank you...</Source>
+      <Dest>Спасибо...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010149F5]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>The bad man...</Source>
+      <Dest>Плохой человек...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010149F5]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>Don&apos;t you hear him?</Source>
+      <Dest>Ты не слышишь его?</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010149F5]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>He... wants to see you...</Source>
+      <Dest>Он... Хочет увидеть тебя...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010149F3]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>It&apos;s... an inn...</Source>
+      <Dest>Это... Гостиница...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010149F3]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>My dad was with me... but I couldn&apos;t find him...</Source>
+      <Dest>Мой отец был со мной... Но я не смог его найти...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[010149F3]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>I found... him instead...</Source>
+      <Dest>Я нашел... но вместо него...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A20]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I lost... my toys...</Source>
+      <Dest>Я потерял... Мои игрушки...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A21]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Please... help me...</Source>
+      <Dest>Пожалуйста... Помоги мне...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A22]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Can you help me?</Source>
+      <Dest>Ты можешь мне помочь?</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A23]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Please... help me wake up...</Source>
+      <Dest>Пожалуйста... Помоги мне проснуться...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A24]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Help...</Source>
+      <Dest>Помоги...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A25]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I&apos;m scared...</Source>
+      <Dest>Мне страшно...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A27]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Please... help me...</Source>
+      <Dest>Пожалуйста... Помоги мне...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A28]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Be careful...</Source>
+      <Dest>Будь осторожен...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A29]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Good luck...</Source>
+      <Dest>Удачи...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A2C]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Its so... cold...</Source>
+      <Dest>Здесь так... Холодно...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A2D]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I can&apos;t... wake up...</Source>
+      <Dest>Я не могу... Проснуться...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A2E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Dad? Where are you?</Source>
+      <Dest>Папа? Где ты?</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A2F]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Why is this happening?</Source>
+      <Dest>Почему это происходит?</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A31]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No... not again...</Source>
+      <Dest>Нет... Только не это...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A32]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Please stop...</Source>
+      <Dest>Пожалуйста, хватит...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A33]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Please...</Source>
+      <Dest>Пожалуйста...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015A34]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No...</Source>
+      <Dest>Нет...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F99]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>You found one...</Source>
+      <Dest>Ты нашел одну...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F99]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>There are... two others...</Source>
+      <Dest>Остались... Ещё две другие...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F99]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>He knows... you&apos;re here...</Source>
+      <Dest>Он знает... Что ты здесь...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F9C]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>There&apos;s just one left...</Source>
+      <Dest>Осталась только одна...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F9C]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>He&apos;s almost ready for you...</Source>
+      <Dest>Он почти готов...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F9F]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>You found all my toys...</Source>
+      <Dest>Ты нашел все мои игрушки...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F9F]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>Thank you...</Source>
+      <Dest>Спасибо...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015F9F]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>He&apos;s ready to see you... now...</Source>
+      <Dest>Он готов встретиться... сейчас...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015FA2]</EDID>
+      <REC id="0" idMax="2">INFO:NAM1</REC>
+      <Source>He won&apos;t let you... leave...</Source>
+      <Dest>Он не позволит тебе... Уйти...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015FA2]</EDID>
+      <REC id="1" idMax="2">INFO:NAM1</REC>
+      <Source>You should... lay in the snow... get some rest...</Source>
+      <Dest>Тебе стоит... Прилечь в снегу... Немного отдохнуть...</Dest>
+    </String>
+    <String List="2">
+      <EDID>[01015FA2]</EDID>
+      <REC id="2" idMax="2">INFO:NAM1</REC>
+      <Source>It&apos;s what... I did...</Source>
+      <Dest>Это то, что... Я сделал...</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>

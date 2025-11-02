@@ -1,0 +1,599 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>AlfredForest.esp</Addon>
+    <Source>english</Source>
+    <Dest>russian</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0">
+      <EDID>DreamBed</EDID>
+      <REC>ACTI:FULL</REC>
+      <Source>Unknown Bed</Source>
+      <Dest>Незнакомая кровать</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamBed</EDID>
+      <REC>ACTI:RNAM</REC>
+      <Source>Enter Dream</Source>
+      <Dest>Войти в грёзу</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamNecklace</EDID>
+      <REC>ARMO:FULL</REC>
+      <Source>Mysterious Necklace</Source>
+      <Dest>Загадочное ожерелье</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamQuestBook</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Dream Journal</Source>
+      <Dest>Дневник грёз</Dest>
+    </String>
+    <String List="0">
+      <EDID>Book0WolfQueenVDUPLICATE004</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>The Wolf Queen, v3</Source>
+      <Dest>Королева-Волчица</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamTorch</EDID>
+      <REC>LIGH:FULL</REC>
+      <Source>Torch of the Soul</Source>
+      <Dest>Факел души</Dest>
+    </String>
+    <String List="0">
+      <EDID>TorchDUPLICATE002</EDID>
+      <REC>LIGH:FULL</REC>
+      <Source>Torch</Source>
+      <Dest>Факел</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncFrostbiteSpiderLargeDUPLICATE001</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Frostbite Spider</Source>
+      <Dest>Морозный паук</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncFrostbiteSpiderLarge_Alfred</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Frostbite Spider</Source>
+      <Dest>Морозный паук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestBoy</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>The Boy</Source>
+      <Dest>Мальчик</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestBoy</EDID>
+      <REC>NPC_:SHRT</REC>
+      <Source>The Boy</Source>
+      <Dest>Мальчик</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncSpriggan_Dream</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Spriggan</Source>
+      <Dest>Спригган</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncSkeletonArmor01Melee1H00</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Skeleton</Source>
+      <Dest>Скелет</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncSkeletonNecro01Melee1H</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Corrupted Shade</Source>
+      <Dest>Порченая тень</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncSpriggan</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Spriggan</Source>
+      <Dest>Спригган</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncSprigganDUPLICATE001</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Spriggan</Source>
+      <Dest>Спригган</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamCabin</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Dream Cabin</Source>
+      <Dest>Хижина грёз</Dest>
+    </String>
+    <String List="0">
+      <EDID>aaaMarkers</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Marker Storage Unit</Source>
+      <Dest>Контейнер для меток</Dest>
+    </String>
+    <String List="0">
+      <EDID>UnownedCell</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Unowned Cell</Source>
+      <Dest>Свободное игровое пространство</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForest</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Dream Forest</Source>
+      <Dest>Лес сновидений</Dest>
+    </String>
+    <String List="0">
+      <EDID>AAADeleteWhenDoneTestJeremy</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>TestTony</Source>
+      <Dest>ТестТони</Dest>
+    </String>
+    <String List="0">
+      <EDID>Tamriel</EDID>
+      <REC>WRLD:FULL</REC>
+      <Source>Skyrim</Source>
+      <Dest>Скайрим</Dest>
+    </String>
+    <String List="0">
+      <EDID>[0500EE01]</EDID>
+      <REC>REFR:FULL</REC>
+      <Source>Nightmare Entrance</Source>
+      <Dest>Врата Кошмара</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic06</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>You&apos;re obviously a thief. I kill thieves. (Intimidate)</Source>
+      <Dest>Очевидно же, что ты вор. А я воров убиваю. (Угроза)</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopicWalkaway</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Forget it. I&apos;ll come back.</Source>
+      <Dest>Забудь. Я вернусь.</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic05</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>This is obviously a shakedown. (Persuade)</Source>
+      <Dest>Это явное вымогательство. (Убеждение)</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic04</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>This is obviously a shakedown, but I&apos;ll pay. (&lt;BribeCost&gt; gold)</Source>
+      <Dest>Это явно вымогательство, но, так и быть, я заплачу. (&lt;BribeCost&gt; золото)</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What&apos;s the tax for?</Source>
+      <Dest>Что за налог?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest_MeetingBoyBranchTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Who are you, Kid? Where am I?</Source>
+      <Dest>Кто ты такой, малыш? Где я?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest_ReturningBoyBranchTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>I have found the Necklace.</Source>
+      <Dest>Я нашел ожерелье.</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest_Name</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What is your name?</Source>
+      <Dest>Как твоё имя?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest_Place</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What is this place?</Source>
+      <Dest>Что это за место?</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Missing Necklaces</Source>
+      <Dest>Пропавшее ожерелье</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest</EDID>
+      <REC id="1" idMax="3">QUST:NNAM</REC>
+      <Source>Find the way to enter the Cabin</Source>
+      <Dest>Найти способ проникнуть в хижину</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest</EDID>
+      <REC id="2" idMax="3">QUST:NNAM</REC>
+      <Source>Find the missing Necklace</Source>
+      <Dest>Отыскать пропавшее ожерелье</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamForestQuest</EDID>
+      <REC id="3" idMax="3">QUST:NNAM</REC>
+      <Source>Return back to the boy</Source>
+      <Dest>Вернуться назад к мальчику</Dest>
+    </String>
+    <String List="1">
+      <EDID>DreamQuestBook</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>[pagebreak]
+&lt;p align=&quot;center&quot;&gt;
+
+
+Dream Journal
+Vol. 01
+
+
+Collin Jerizkey
+&lt;/p&gt;
+
+
+[pagebreak]
+&lt;p align=&quot;left&quot;&gt;
+&lt;i&gt; &lt;/i&gt;
+
+Beneath the Inn where travelers rest,
+The cellar sleeps in winter’s breast.
+No flame can reach its buried stone,
+Where snow has claimed the casks as throne.
+
+
+
+The wind remembers, soft and low,
+The names of those who dreamed below.
+The snow forgets, the stone does not,
+What warmth once lived, it long forgot.
+
+73525
+47408
+-5895
+&lt;/p&gt;</Source>
+      <Dest>[pagebreak]
+&lt;p align=&quot;center&quot;&gt;
+
+
+Дневник грёз
+Том 1
+
+
+Коллин Джеризки
+&lt;/p&gt;
+
+
+[pagebreak]
+&lt;p align=&quot;left&quot;&gt;
+&lt;i&gt; &lt;/i&gt;
+
+Под крышей хижины одной,
+Где путник обретёт покой,
+В объятьях стужи погреб спит,
+Во мраке тьмы зимой укрыт.
+
+И не пробьётся свет огня
+Сквозь скрытый мёртвый сон,
+Где снег - хозяин бытия
+Укрыл бочки как трон.
+
+Холодный мягкий ветерок
+Мне имя путника шепнёт.
+Он помнит всех, кто здесь до нас
+Дремал под крышей в тёмный час.
+
+Суровый снег забывчив, но
+Булыжник помнит хорошо
+Ту жизнь, согретую теплом,
+Что нынче видит вечный сон.
+
+73525
+47408
+-5895
+&lt;/p&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>Book0WolfQueenVDUPLICATE004</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>[pagebreak]
+&lt;p align=&quot;center&quot;&gt;
+
+
+The Wolf Queen
+Book Three
+
+
+by 
+Waughin Jarth
+&lt;/p&gt;
+
+
+
+[pagebreak]
+&lt;p align=&quot;left&quot;&gt;
+&lt;i&gt;From the pen of the first century third era sage Montocai:&lt;/i&gt;
+
+3E 98
+The Emperor Pelagius Septim II died a few weeks before the end of the year, on the 15th of Evening Star during the festival of North Wind&apos;s Prayer, which was considered a bad omen for the Empire. He had ruled over a difficult seventeen years. In order to fill the bankrupt treasury, Pelagius had dismissed the Elder Council, forcing them to buy back their positions. Several good but poor councilors had been lost. Many say the Emperor had died as a result of being poisoned by a vengeful former Council member.
+
+His children came to attend his funeral and the coronation of the next Emperor. His youngest son Prince Magnus, 19 years of age, arrived from Almalexia, where he had been a councilor to the royal court. 21-year-old Prince Cephorus arrived from Gilane with his Redguard bride, Queen Bianki. Prince Antiochus at 43 years of age, the eldest child and heir presumptive, had been with his father in the Imperial City. The last to appear was his only daughter, Potema, the so-called Wolf Queen of Solitude. Thirty years old and radiantly beautiful, she arrived with a magnificent entourage, accompanied by her husband, the elderly King Mantiarco and her year-old son, Uriel.
+
+All expected Antiochus to assume the throne of the Empire, but no one knew what to expect from the Wolf Queen.
+
+
+3E 99
+&quot;Lord Vhokken has been bringing several men to your sister&apos;s chambers late at night every night this week,&quot; offered the Spymaster. &quot;Perhaps if her husband were made aware --&quot;
+
+&quot;My sister is a devotee of the conqueror gods Reman and Talos, not the love goddess Dibella. She is plotting with those men, not having orgies with them. I&apos;d wager I&apos;ve slept with more men than she has,&quot; laughed Antiochus, and then grew serious. &quot;She&apos;s behind the delay of the council offering me the crown, I know it. Six weeks now. They say they need to update records and prepare for the coronation. I&apos;m the Emperor! Crown me, and to Oblivion with the formalities!&quot;
+
+&quot;Your sister is surely no friend of yours, your majesty, but there are other factors at play. Do not forget how your father treated the Council. It is they who need following, and if need be, strong convincing,&quot; The Spymaster added, with a suggestive stab of his dagger.
+
+&quot;Do so, but keep your eye on the damnable Wolf Queen as well. You know where to find me.&quot;
+
+&quot;At which brothel, your highness?&quot; inquired the Spymaster.
+
+&quot;Today being Fredas, I&apos;ll be at the Cat and Goblin.&quot;
+
+The Spymaster noted in his report that night that Queen Potema had no visitors, for she was dining across the Imperial Garden at the Blue Palace with her mother, the Dowager Empress Quintilla. It was a warm night for wintertide and surprisingly cloudless though the day had been stormy. The saturated ground could not take any more, so the formal, structured gardens looked as if they had been glazed with water. The two women took their wine to the wide balcony to look over the grounds.
+
+&quot;I believe you are trying to sabotage your half-brother&apos;s coronation,&quot; said Quintilla, not looking at her daughter. Potema saw how the years had not so much wrinkled her mother as faded her, like the sun on a stone.
+
+&quot;It&apos;s not true,&quot; said Potema. &quot;But would it bother you very much if it were true?&quot;
+
+&quot;Antiochus is not my son. He was eleven years old when I married your father, and we&apos;ve never been close. I think that being heir presumptive has stunted his growth. He is old enough to have a family with grown children, and yet he spends all his time at debauchery and fornication. He will not make a very good Emperor,&quot; Quintilla sighed and then turned to Potema. &quot;But it is bad for the family for seeds of discontent to be sown. It is easy to divide up into factions, but very difficult to unite again. I fear for the future of the Empire.&quot;
+
+&quot;Those sound like the words -- are you, by any chance, dying, mother?&quot;
+
+&quot;I&apos;ve read the omens,&quot; said Quintilla with a faint, ironic smile. &quot;Don&apos;t forget -- I was a renowned sorceress in Camlorn. I will dead in a few months time, and then, not a year later, your husband will die. I only regret that I will not live to see your child Uriel assume the throne of Solitude.&quot;
+
+&quot;Have you seen whether --&quot; Potema stopped, not wanting to reveal too many of her plans, even to a dying woman.
+
+&quot;Whether he will be Emperor? Aye, I know the answer to that too, daughter. Don&apos;t fear: you&apos;ll live to see the answer, one way or the other. I have a gift for him when he is of age,&quot; The Dowager Empress removed a necklace with a single great yellow gem from around her neck. &quot;It&apos;s a soul gem, infused with the spirit of a great werewolf your father and I defeated in battle thirty-six years ago. I&apos;ve enchanted it with spells from the School of Illusion so its wearer may charm whoever he choses. An important skill for a king.&quot;
+
+&quot;And an emperor,&quot; said Potema, taking the necklace. &quot;Thank you, mother.&quot;
+
+An hour later, passing the black branches of the sculpted douad shrubs, Potema noticed a dark figure, which vanished into the shadows under the eaves at her approach. She had noticed people following her before: it was one of the hazards of life in the Imperial court. But this man was too close to her chambers. She slipped the necklace around her neck.
+
+&quot;Come out where I can see you,&quot; she commanded.
+
+The man emerged from the shadows. A dark little fellow of middle-age dressed in black-dyed goatskin. His eyes were fixed, frozen, under her spell.
+
+&quot;Who do you work for?&quot;
+
+&quot;Prince Antiochus is my master,&quot; he said in a dead voice. &quot;I am his spy.&quot;
+
+A plan formed. &quot;Is the Prince in his study?&quot;
+
+&quot;No, milady.&quot;
+
+&quot;And you have access?&quot;
+
+&quot;Yes, milady.&quot;
+
+Potema smiled widely. She had him. &quot;Lead the way.&quot;
+
+The next morning, the storm reappeared in all its fury. The pelting on the walls and ceiling was agony to Antiochus, who was discovering that he no longer had his youthful immunity to a late night of hard drinking. He shoved hard against the Argonian wench sharing his bed.
+
+&quot;Make yourself useful and close the window,&quot; he moaned.
+
+No sooner had the window been bolted then there was a knock at the door. It was the Spymaster. He smiled at the Prince and handed him a sheet of paper.
+
+&quot;What is this?&quot; said Antiochus, squinting his eyes. &quot;I must still be drunk. It looks like orcish.&quot;
+
+&quot;I think you will find it useful, your majesty. Your sister is here to see you.&quot;
+
+Antiochus considered getting dressed or sending his bedmate out, but thought better of it. &quot;Show her in. Let her be scandalized.&quot;
+
+If Potema was scandalized, she did not show it. Swathed in orange and silver silk, she entered the room with a triumphant smile, followed by the man-mountain Lord Vhokken.
+
+&quot;Dear brother, I spoke to my mother last night, and she advised me very wisely. She said I should not battle with you in public, for the good of our family and the Empire. Therefore,&quot; she said, producing from the folds of her robe a piece of paper. &quot;I am offering you a choice.&quot;
+
+&quot;A choice?&quot; said Antiochus, returning her smile. &quot;That does sound friendly.&quot;
+
+&quot;Abdicate your rights to the Imperial throne voluntarily, and there is no need for me to show the Council this,&quot; Potema said, handing her brother the letter. &quot;It is a letter with your seal on it, saying that you knew that your father was not Pelagius Septim II, but the royal steward Fondoukth. Now, before you deny writing the letter, you cannot deny the rumors, nor that the Imperial Council will believe that your father, the old fool, was quite capable of being cuckolded. Whether it&apos;s true or not, or whether the letter is a forgery or not, the scandal of it would ruin your chances of being the Emperor.&quot;
+
+Antiochus&apos;s face had gone white with fury.
+
+&quot;Don&apos;t fear, brother,&quot; said Potema, taking back the letter from his shaking hands. &quot;I will see to it that you have a very comfortable life, and all the whores your heart, or any other organ, desires.&quot;
+
+Suddenly Antiochus laughed. He looked over at his Spymaster and winked. &quot;I remember when you broke into my stash of Khajiiti erotica and blackmailed me. That was close to twenty years ago. We&apos;ve got better locks now, you must have noticed. It must have killed you that you couldn&apos;t use your own skills to get what you wanted.&quot;
+
+Potema merely smiled. It didn&apos;t matter. She had him.
+
+&quot;You must have charmed my servant here into getting you into my study to use my seal,&quot; Antiochus smirked. &quot;A spell, perhaps, from your mother, the witch?&quot;
+
+Potema continued to smile. Her brother was cleverer than she thought.
+
+&quot;Did you know that Charm spells, even powerful ones, only last so long?  Of course, you didn&apos;t. You never were one for magic. Let me tell you, a generous salary is a stronger motivation for keeping a servant in the long run, sister,&quot; Antiochus took out his own sheet of paper. &quot;Now I have a choice for you.&quot;
+
+&quot;What is that?&quot; said Potema, her smile faltering.
+
+&quot;It looks like nonsense, but if you know what you&apos;re looking for, it&apos;s very clear. It&apos;s a practice sheet -- your handwriting attempting to look like my handwriting. It&apos;s a good gift you have. I wonder if you haven&apos;t done this before, imitating another person&apos;s handwriting. I understand a letter was found from your husband&apos;s dead wife saying that his first son was a bastard. I wonder if you wrote that letter. I wonder if I showed this evidence of your gift to your husband whether he would believe you wrote that letter. In the future, dear Wolf Queen, don&apos;t lay the same trap twice.&quot;
+
+Potema shook her head, furious, unable to speak.
+
+&quot;Give me your forgery and go take a walk in the rain. And then, later today, unhatch whatever other plots you have to keep me from the throne.&quot; Antiochus fixed his eyes on Potema&apos;s. &quot;I will be Emperor, Wolf Queen. Now go.&quot;
+
+Potema handed her brother the letter and left the room. For a few moments, out in the hallway, she said nothing. She merely glared at the slivers of rainwater dripping down the marble wall from a tiny, unseen crack.
+
+&quot;Yes, you will, brother,&quot; she said. &quot;But not for very long.&quot;&lt;/p&gt;</Source>
+      <Dest>[pagebreak]
+&lt;p align=&quot;center&quot;&gt;
+
+
+Королева-Волчица
+Книга Третья
+
+
+Автор:
+Вогин Джарт
+&lt;/p&gt;
+
+
+
+[pagebreak]
+&lt;p align=&quot;left&quot;&gt;
+&lt;i&gt;Из-под пера мудреца Монтокая, жившего в третью эру первого века:&lt;/i&gt;
+
+3E 98
+Император Пелагий Септим II скончался за несколько недель до конца года, в 15-й день Вечерней Звезды во время фестиваля Молитвы Северного Ветра, что сочли дурным предзнаменованием для Империи. Он правил семнадцать трудных лет. Дабы пополнить опустевшую казну, Пелагий распустил Старший Совет, вынудив советников выкупать свои должности обратно. Так были потеряны несколько достойных, но небогатых сановников. Многие говорят, что Император пал жертвой отравления от руки мстительного бывшего члена Совета.
+
+Его дети прибыли на похороны и коронацию следующего Императора. Младший сын, принц Магнус, 19 лет от роду, прибыл из Алмалексии, где был советником при королевском дворе. 21-летний принц Кефор прибыл из Гилейна со своей редгардской невестой, королевой Бьянки. Принц Антиох, 43-х лет, старший ребёнок и наследник престола, находился с отцом в Имперском городе. Последней появилась его единственная дочь, Потема, так называемая  Королева-Волчица Солитьюда. Тридцати лет от роду и ослепительно красивая, она прибыла с великолепной свитой в сопровождении своего престарелого супруга, короля Мантиарко, и годовалого сына, Уриэля.
+
+Все ожидали, что Антиох займёт трон Империи, но никто не знал, чего ждать от Королевы-Волчицы.
+
+
+3E 99
+«Лорд Вхоккен уже неделю каждую ночь приводит в покои вашей сестры разных мужчин, — доложил Главный Шпион. — Возможно, если бы её супруг узнал об этом...»
+
+«Моя сестра поклоняется богам-завоевателям Реману и Талосу, а не богине любви Дибелле. Она с ними строит козни, а не предаётся оргиям. Бьюсь об заклад, я переспал с большим числом мужчин, чем она», — рассмеялся Антиох, но тут же стал серьёзен. «Это она стоит за задержкой с предложением мне короны от Совета, я знаю. Уже шесть недель. Говорят, им нужно обновить записи и подготовиться к коронации. Я — Император! Коронуйте меня, а формальности — к Обливиону!»
+
+«Ваша сестра, вне сомнения, вам не друг, ваше величество, но здесь замешаны и другие факторы. Не забывайте, как ваш отец обращался с Советом. Именно за ними нужно следить, и, если потребуется, как следует убедить», — добавил Главный Шпион, многозначительно взмахнув кинжалом.
+
+«Сделай так, но не спускай глаз с проклятой Королевы-Волчицы. Ты знаешь, где меня найти».
+
+«В каком именно борделе, ваше высочество?» — поинтересовался Главный Шпион.
+
+«Сегодня Фредас, так что я буду в «Коте и Гоблине».
+
+Той же ночью Главный Шпион отметил в своём отчёте, что у королевы Потемы не было посетителей, ибо она ужинала в Имперском саду в Голубом Дворце со своей матерью, вдовствующей императрицей Квинтиллой. Ночь была тёплой для зимы и на удивление безоблачной, хотя день выдался ненастным. Насыщенная влагой земля не могла принять больше, и ухоженные, строгие сады казались покрытыми глазурью из воды. Женщины вынесли вино на широкий балкон, чтобы полюбоваться видом.
+
+«Полагаю, ты пытаешься сорвать коронацию своего сводного брата», — сказала Квинтилла, не глядя на дочь. Потема видела, как годы не столько избороздили морщинами её мать, сколько обесцветили её, подобно солнцу, воздействующему на камень.
+
+«Это неправда, — ответила Потема. — Но сильно ли бы ты расстроилась, будь это правдой?»
+
+«Антиох — не мой сын. Ему было одиннадцать, когда я вышла замуж за твоего отца, и мы никогда не были близки. Я думаю, статус наследника престола затормозил его развитие. Он уже в том возрасте, когда можно обзавестись семьёй со взрослыми детьми, а он всё время тратит на разврат и блуд. Из него не выйдет хорошего Императора», — вздохнула Квинтилла и повернулась к Потеме. — «Но для семьи губительно сеять семена раздора. Разделиться на фракции легко, но вновь объединиться — очень трудно. Я боюсь за будущее Империи».
+
+«Как будто чьи-то предсмертные слова... Матушка, ты, случайно, не умираешь?»
+
+«Я читала знамения, — сказала Квинтилла со слабой ироничной улыбкой. — Не забывай — я была известной чародейкой в Камлорне. Я умру через несколько месяцев, а затем, менее чем через год, умрёт твой муж. Жалею лишь, что не доживу до того дня, когда твой ребёнок, Уриэль, взойдёт на трон Солитьюда».
+
+«Ты видела, будет ли он...» — Потема запнулась, не желая раскрывать слишком много своих планов даже умирающей женщине.
+
+«Будет ли он Императором? Да, дочь, я знаю и ответ на этот вопрос. Не бойся: ты доживёшь до ответа, так или иначе. У меня для него есть дар, на совершеннолетие». Вдовствующая императрица сняла с шеи ожерелье с единственным крупным жёлтым самоцветом. «Это камень душ, в который заключён дух великого оборотня, побеждённого твоим отцом и мной в битве тридцать шесть лет назад. Я зачаровала его заклинаниями Школы Иллюзии, чтобы носящий мог очаровать любого, кого пожелает. Важный навык для короля».
+
+«И для императора», — сказала Потема, принимая ожерелье. «Благодарю, матушка».
+
+Час спустя, проходя мимо чёрных ветвей подстриженных кустов, Потема заметила тёмную фигуру, которая скрылась в тени под карнизом как только она приблизилась. Она и раньше замечала, что за ней следят: одна из опасностей жизни при Имперском дворе. Но этот человек был слишком близко к её покоям. Она надела ожерелье на шею.
+
+«Выйди на свет, где я могу тебя видеть», — приказала она.
+
+Человек вышел из тени. Невысокий смуглый человечек средних лет, одетый в крашеную чёрную козью шкуру. Его глаза застыли, заворожённые её чарами.
+
+«На кого ты работаешь?»
+
+«Принц Антиох — мой господин, — проговорил он мёртвым голосом. — Я его шпион».
+
+В её голове созрел план. «Принц в своём кабинете?»
+
+«Нет, миледи».
+
+«И у тебя есть доступ?»
+
+«Да, миледи».
+
+Потема широко улыбнулась. Попался. «Веди».
+
+На следующее утро шторм разбушевался с новой силой. Студёные струи, хлеставшие в стены и крышу, причиняли Антиоху невыносимую муку: он с горечью обнаружил, что с годами утратил юношескую невосприимчивость к тяжёлым ночным возлияниям. Он грубо оттолкнул аргонианку, делившую с ним ложе.
+
+«Принеси хоть какую-то пользу и закрой окно», — простонал он.
+
+Едва окно было заперто, как в дверь постучали. Это был Главнй Шпион. Он улыбнулся принцу и протянул ему листок бумаги.
+
+«Что это?» — спросил Антиох, щурясь. — «Я, наверное, ещё пьян. Словно на орчьем написано».
+
+«Полагаю, вы найдёте это полезным, ваше величество. Ваша сестра здесь и просит аудиенции».
+
+Антиох подумал одеться или выпроводить свою наложницу, но передумал. «Пусть войдёт. Шокируем её».
+
+Если Потема и была шокирована, то не подала виду. Закутанная в оранжевый и серебряный шёлк, она вошла в комнату с торжествующей улыбкой, за ней следовал человек-гора лорд Воккен.
+
+«Любезный брат, я вчера беседовала с матушкой, и она дала мне очень мудрый совет. Она сказала, что мне не следует сражаться с тобой публично, ради блага нашей семьи и Империи. Посему, — сказала она, извлекая из складок своего одеяния лист бумаги, — я предлагаю тебе выбор».
+
+«Выбор? — улыбнулся в ответ Антиох. — Звучит по-дружески».
+
+«Добровольно откажись от прав на Имперский трон, и мне не придётся показывать Совету вот это», — Потема протянула брату письмо. — «Это письмо с твоей печатью, где говорится, что ты знал о том, что твой отец — не Пелагий Септим II, а королевский управитель Фондук. И прежде чем ты станешь отрицать, что писал его, ты не сможешь отрицать существование слухов, как и то, что Имперский Совет поверит, что твой отец, старый дурак, вполне мог быть рогоносцем. Правда это или нет, настоящее письмо или подделка — скандал похоронит твои шансы стать Императором».
+
+Лицо Антиоха побелело от ярости.
+
+«Не бойся, братец, — сказала Потема, забирая письмо из его дрожащих рук. — Я позабочусь, чтобы твоя жизнь была очень комфортной, со всеми блудницами, каких пожелает твоё сердце или любой другой орган».
+
+Внезапно Антиох рассмеялся. Он взглянул на своего Главного Шпиона и подмигнул. «Я помню, как ты вскрыла мою заначку с каджиитскими эротическими свитками и шантажировала меня. Это было лет двадцать назад. Сейчас у нас замки получше, ты, наверное, заметила. Должно быть, тебя убивало, что ты не смогла использовать свои собственные навыки, чтобы получить желаемое».
+
+Потема лишь улыбалась. Это не имело значения. Его судьба в её руках.
+
+«Ты, должно быть, очаровала моего слугу, чтобы он ввёл тебя в мой кабинет и ты могла воспользоваться моей печатью, — усмехнулся Антиох. — Заклинание, наверное, от твоей матери, от той ведьмы?»
+
+Потема продолжала улыбаться. Её брат был умнее, чем она предполагала.
+
+«Ты знала, что чары, даже сильные, действуют лишь ограниченное время? Конечно, нет. Ты никогда не была сильна в магии. Позволь тебе сказать, сестра, что в долгосрочной перспективе щедрое жалование — куда более сильная мотивация для слуги», — Антиох достал свой собственный лист бумаги. — «А теперь у меня есть выбор для тебя».
+
+«Что это?» — спросила Потема, и её улыбка померкла.
+
+«Выглядит как бессмыслица, но если знать, что ищешь, всё становится ясно. Это черновик — твои попытки сымитировать мой почерк. Да у тебя талант. Интересно, не делала ли ты этого раньше — не подделывала ли чей-то почерк. Я слышал, было найдено письмо от покойной жены твоего мужа, где говорилось, что его первый сын — бастард. Интересно, не ты ли написала то письмо. Интересно, поверил бы твой муж, что это ты его написала, покажи я ему эти доказательства твоих возможностей. В будущем, дорогая Королева-Волчица, не стоит дважды использовать одну и ту же ловушку».
+
+Вне себя от ярости, Потема потеряла дар речи и лишь покачала головой. 
+
+«Отдай мне свою подделку и иди прогуляйся под дождём.  А затем, сегодня чуть позже, расплети все свои интриги, которые ты затеяла, чтобы не дать мне занять трон». Антиох уставился прямо в глаза Потеме. «Я буду Императором,Королева-Волчица. А теперь иди».
+
+Потема отдала брату письмо и вышла из комнаты.  Несколько мгновений, стоя в коридоре, она молчала. Она лишь с ненавистью смотрела на струйки дождевой воды, стекавшие по мраморной стене из крошечной, невидимой трещинки.
+
+«Да, братец, будешь, — сказала она. — Но недолго».&lt;/p&gt;</Dest>
+    </String>
+    <String List="1">
+      <EDID>DreamForestQuest</EDID>
+      <REC id="0" idMax="3">QUST:CNAM</REC>
+      <Source>The boy promised to help me escape the nightmare if I can find the missing Necklace.</Source>
+      <Dest>Мальчик пообещал помочь мне выбраться из ночного кошмара, если я смогу найти пропавшее ожерелье.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DreamForestQuest</EDID>
+      <REC id="1" idMax="3">QUST:CNAM</REC>
+      <Source>The cabin door is now unlocked. I need to find the missing necklace.</Source>
+      <Dest>Теперь дверь хижины открыта. Мне нужно найти пропавшее ожерелье.</Dest>
+    </String>
+    <String List="1">
+      <EDID>DreamForestQuest</EDID>
+      <REC id="2" idMax="3">QUST:CNAM</REC>
+      <Source>I have found the necklace. It&apos;s time to give it back to thet boy and leave this nightmare.</Source>
+      <Dest>Я нашел ожерелье. Пришло время вернуть его тому мальчику и покинуть этот кошмар. </Dest>
+    </String>
+    <String List="1">
+      <EDID>DreamForestQuest</EDID>
+      <REC id="3" idMax="3">QUST:CNAM</REC>
+      <Source>The quest is complete.</Source>
+      <Dest>Квест выполнен</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0501E68E]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Help, sir! Help me! I&apos;m cold. And scared. You need to help me!</Source>
+      <Dest>Помогите, господин! Помогите мне! Я замёрз. Мне страшно. Вы должны мне помочь!</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0501E694]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Ohh thank you so much, sir!</Source>
+      <Dest>О, большое спасибо, господин!</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0501E691]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>My name is Collin. I have been trapped in this places for a really long time.</Source>
+      <Dest>Меня зовут Колин. Я уже давно не могу выбраться из этих мест.</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0501E693]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>I don&apos;t know, sir. I was feeling hungry but I had no food to eat. So I decided to take a nap. And then I woke up in this place... alone by myself.</Source>
+      <Dest>Я не знаю, господин. Я хотел есть, но есть было нечего. Так что я решил вздремнуть. А потом проснулся в этом месте... Совсем один.</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>

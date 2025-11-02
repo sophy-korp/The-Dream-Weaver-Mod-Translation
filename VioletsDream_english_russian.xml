@@ -1,0 +1,837 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SSTXMLRessources>
+  <Params>
+    <Addon>VioletsDream.esp</Addon>
+    <Source>english</Source>
+    <Dest>russian</Dest>
+    <Version>2</Version>
+  </Params>
+  <Content>
+    <String List="0">
+      <EDID>DreamBed</EDID>
+      <REC>ACTI:FULL</REC>
+      <Source>Violet&apos;s Bed</Source>
+      <Dest>Кровать Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamBed</EDID>
+      <REC>ACTI:RNAM</REC>
+      <Source>Sleep</Source>
+      <Dest>Сон</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_PuzzleActivator</EDID>
+      <REC>ACTI:FULL</REC>
+      <Source>OfferingAltar</Source>
+      <Dest>Алтарь для подношений</Dest>
+    </String>
+    <String List="0">
+      <EDID>01QuestBox</EDID>
+      <REC>ACTI:FULL</REC>
+      <Source>Quest</Source>
+      <Dest>Квест</Dest>
+    </String>
+    <String List="0">
+      <EDID>EnchArmorDragonscaleBootsCarry05</EDID>
+      <REC>ARMO:FULL</REC>
+      <Source>Dreamwalker Boots</Source>
+      <Dest>Сапоги Сноходца </Dest>
+    </String>
+    <String List="0">
+      <EDID>01_DreamWalkers</EDID>
+      <REC>ARMO:FULL</REC>
+      <Source>Dream Walkers</Source>
+      <Dest>Сноходцы</Dest>
+    </String>
+    <String List="0">
+      <EDID>ArmorSummersetShadowsGuildBootsDUPLICATE001</EDID>
+      <REC>ARMO:FULL</REC>
+      <Source>Summerset Shadows Boots</Source>
+      <Dest>Сапоги Саммерсетских теней </Dest>
+    </String>
+    <String List="0">
+      <EDID>01_RiddleNoteDUPLICATE001</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Wilson&apos;s note</Source>
+      <Dest>Записка Уилсона</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_RiddleNoteDUPLICATE002</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Violet&apos;s Final Note</Source>
+      <Dest>Последняя записка Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_RiddleNote</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Violet&apos;s Note</Source>
+      <Dest>Записка Виолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>MS09LetterDUPLICATE002</EDID>
+      <REC>BOOK:FULL</REC>
+      <Source>Letter from Olfina</Source>
+      <Dest>Письмо Ольфины</Dest>
+    </String>
+    <String List="0">
+      <EDID>OfferingBarrelpsc</EDID>
+      <REC>CONT:FULL</REC>
+      <Source>Chest</Source>
+      <Dest>Сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_Platform1</EDID>
+      <REC>CONT:FULL</REC>
+      <Source>Chest</Source>
+      <Dest>Сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>NobleChestDUPLICATE002</EDID>
+      <REC>CONT:FULL</REC>
+      <Source>Chest</Source>
+      <Dest>Сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>BYOHHouseStrongBox</EDID>
+      <REC>CONT:FULL</REC>
+      <Source>Violet&apos;s Chest</Source>
+      <Dest>Сундук Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>RiftenDoorDUPLICATE003</EDID>
+      <REC>DOOR:FULL</REC>
+      <Source>Door</Source>
+      <Dest>Дверь</Dest>
+    </String>
+    <String List="0">
+      <EDID>02_BossDoor</EDID>
+      <REC>DOOR:FULL</REC>
+      <Source>Door</Source>
+      <Dest>Дверь</Dest>
+    </String>
+    <String List="0">
+      <EDID>Torth01</EDID>
+      <REC>LIGH:FULL</REC>
+      <Source>Twi-Light</Source>
+      <Dest>Полусвет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_Twlight</EDID>
+      <REC>LIGH:FULL</REC>
+      <Source>Twi-Light</Source>
+      <Dest>Полусвет</Dest>
+    </String>
+    <String List="0">
+      <EDID>TorchDUPLICATE004</EDID>
+      <REC>LIGH:FULL</REC>
+      <Source>Torch</Source>
+      <Dest>Факел</Dest>
+    </String>
+    <String List="0">
+      <EDID>TorchDUPLICATE003</EDID>
+      <REC>LIGH:FULL</REC>
+      <Source>Torch</Source>
+      <Dest>Факел</Dest>
+    </String>
+    <String List="0">
+      <EDID>TorchDUPLICATE002</EDID>
+      <REC>LIGH:FULL</REC>
+      <Source>Torch</Source>
+      <Dest>Факел</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_PuzzleItemBook</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Violet&apos;s Diary</Source>
+      <Dest>Дневник Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_PuzzleItemSkull</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Violet&apos;s Head</Source>
+      <Dest>Голова Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_PuzzleItemQuill</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Violet&apos;s Flower</Source>
+      <Dest>Цветок Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_PuzzleItemTeddyBear</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Violet&apos;s Teddybear</Source>
+      <Dest>Плюшевый мишка Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>BoneHumanSkullFullDUPLICATE001</EDID>
+      <REC>MISC:FULL</REC>
+      <Source>Skull</Source>
+      <Dest>Череп</Dest>
+    </String>
+    <String List="0">
+      <EDID>Boss_OfferingGuardian</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>The Dream Weaver</Source>
+      <Dest>Ткач Снов</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamWeav_NPC</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Violet Thales</Source>
+      <Dest>Вайолет Тейлс</Dest>
+    </String>
+    <String List="0">
+      <EDID>DreamWeav_NPC</EDID>
+      <REC>NPC_:SHRT</REC>
+      <Source>Violet</Source>
+      <Dest>Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncDwarvenSpider01</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>DreamWeavers</Source>
+      <Dest>Ткачи Снов</Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC2ExpSpiderTemplate</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Imbued Spider</Source>
+      <Dest>Разъяренный паук</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_VioletThales</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Violet Thales</Source>
+      <Dest>Вайолет Тейлс</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_VioletThales</EDID>
+      <REC>NPC_:SHRT</REC>
+      <Source>Violet</Source>
+      <Dest>Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncSkeleton01AmbushMelee1HShield</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Corrupted Shade</Source>
+      <Dest>Порченая тень</Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC2ExpSpiderPoisonCloakingFriend</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Poisonous Cloaked Spider</Source>
+      <Dest>Скрытый ядовитый паук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC2ExpSpiderPoisonJumping</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Jumping Poisonous Spider</Source>
+      <Dest>Прыгающий ядовитый паук</Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC2ExpSpiderAlbino</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Dream Weavers</Source>
+      <Dest>Ткачи Снов</Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC2ExpSpiderFrostJumping</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Jumping Frost Spider</Source>
+      <Dest>Прыгающий морозный паук</Dest>
+    </String>
+    <String List="0">
+      <EDID>EncDraugr02Template</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>The Dream Weaver</Source>
+      <Dest>Ткач Снов</Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC2ExpSpiderOil</EDID>
+      <REC>NPC_:FULL</REC>
+      <Source>Oil Spider</Source>
+      <Dest>Масляный паук</Dest>
+    </String>
+    <String List="0">
+      <EDID>RoriksteadLemkilsFarmDUPLICATE001</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Lemkil&apos;s Farmhouse</Source>
+      <Dest>Фермерский дом Лемкила</Dest>
+    </String>
+    <String List="0">
+      <EDID>LiarsRetreat01</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Liar&apos;s Retreat</Source>
+      <Dest>Пристанище Лжеца </Dest>
+    </String>
+    <String List="0">
+      <EDID>03DreamScapey</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Violet&apos;s Dream</Source>
+      <Dest>Сон Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>RoriksteadLemkilsFarm</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Lemkil&apos;s Farmhouse</Source>
+      <Dest>Фермерский дом Лемкила</Dest>
+    </String>
+    <String List="0">
+      <EDID>AbandonedPrisonDUPLICATE002</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Abandoned Prison</Source>
+      <Dest>Заброшенная тюрьма </Dest>
+    </String>
+    <String List="0">
+      <EDID>01DreamScapeyDUPLICATE001</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Abandoned Prison</Source>
+      <Dest>Заброшенная тюрьма </Dest>
+    </String>
+    <String List="0">
+      <EDID>02DreamScapey</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Abandoned Prison</Source>
+      <Dest>Заброшенная тюрьма </Dest>
+    </String>
+    <String List="0">
+      <EDID>Darkshade01</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Darkshade</Source>
+      <Dest>Мрачная тень</Dest>
+    </String>
+    <String List="0">
+      <EDID>Bthardamz02</EDID>
+      <REC>CELL:FULL</REC>
+      <Source>Bthardamz Lower District</Source>
+      <Dest>Нижний район Бтардамза</Dest>
+    </String>
+    <String List="0">
+      <EDID>Tamriel</EDID>
+      <REC>WRLD:FULL</REC>
+      <Source>Skyrim</Source>
+      <Dest>Скайрим</Dest>
+    </String>
+    <String List="0">
+      <EDID>[0A0F41BC]</EDID>
+      <REC>REFR:FULL</REC>
+      <Source>Violet&apos;s Fate</Source>
+      <Dest>Судьба Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC1ForebearsHoldout</EDID>
+      <REC>WRLD:FULL</REC>
+      <Source>Forebears&apos; Holdout</Source>
+      <Dest>Укрытие Старейшин </Dest>
+    </String>
+    <String List="0">
+      <EDID>DLC2SolstheimWorld</EDID>
+      <REC>WRLD:FULL</REC>
+      <Source>Solstheim</Source>
+      <Dest>Солстейм</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic06</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>You&apos;re obviously a thief. I kill thieves. (Intimidate)</Source>
+      <Dest>Очевидно же, что ты вор. А я воров убиваю. (Угроза)</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopicWalkaway</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Forget it. I&apos;ll come back.</Source>
+      <Dest>Забудь. Я вернусь.</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic05</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>This is obviously a shakedown. (Persuade)</Source>
+      <Dest>Это явное вымогательство. (Убеждение)</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic04</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>This is obviously a shakedown, but I&apos;ll pay. (&lt;BribeCost&gt; gold)</Source>
+      <Dest>Это явно вымогательство, но, так и быть, я заплачу. (&lt;BribeCost&gt; золото)</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRiftenGateNorthBranchTopic01</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What&apos;s the tax for?</Source>
+      <Dest>Что за налог?</Dest>
+    </String>
+    <String List="0">
+      <EDID>BYOHHouseSkeeverInfestationTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>What is it?</Source>
+      <Dest>Что это?</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting_Violet01Topic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Who are you?</Source>
+      <Dest>Кто ты?</Dest>
+    </String>
+    <String List="0">
+      <EDID>[0A121AE0]</EDID>
+      <REC>INFO:RNAM</REC>
+      <Source>Who are you?</Source>
+      <Dest>Кто ты?</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting_NxtTopic</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Can you tell me what happened to you?</Source>
+      <Dest>Можешь рассказать,что с тобой случилось?</Dest>
+    </String>
+    <String List="0">
+      <EDID>[0A15E6EA]</EDID>
+      <REC>INFO:RNAM</REC>
+      <Source>Can you tell me what happened to you?</Source>
+      <Dest>Можешь рассказать,что с тобой случилось?</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting_Topic2</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Then tell me.</Source>
+      <Dest>Тогда расскажи мне. </Dest>
+    </String>
+    <String List="0">
+      <EDID>[0A15E6EC]</EDID>
+      <REC>INFO:RNAM</REC>
+      <Source>Then tell me.</Source>
+      <Dest>Тогда расскажи мне. </Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting_topic03</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Is it safe?</Source>
+      <Dest>Это опасно?</Dest>
+    </String>
+    <String List="0">
+      <EDID>[0A15E6EE]</EDID>
+      <REC>INFO:RNAM</REC>
+      <Source>Is it safe?</Source>
+      <Dest>Это опасно?</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreetingn</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Inside the shack?</Source>
+      <Dest>В хижине?</Dest>
+    </String>
+    <String List="0">
+      <EDID>[0A1D81AF]</EDID>
+      <REC>INFO:RNAM</REC>
+      <Source>Inside the shack?</Source>
+      <Dest>В хижине?</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreetingnnn</EDID>
+      <REC>DIAL:FULL</REC>
+      <Source>Is it safe?</Source>
+      <Dest>Это опасно?</Dest>
+    </String>
+    <String List="0">
+      <EDID>[0A1D81B1]</EDID>
+      <REC>INFO:RNAM</REC>
+      <Source>Is it safe?</Source>
+      <Dest>Это опасно?</Dest>
+    </String>
+    <String List="0">
+      <EDID>02_PuzzleQuest</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Violet&apos;s Dream</Source>
+      <Dest>Сон Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Violet&apos;s Dream</Source>
+      <Dest>Сон Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="0" idMax="12">QUST:NNAM</REC>
+      <Source>Speak to Violet</Source>
+      <Dest>Поговорить с Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="1" idMax="12">QUST:NNAM</REC>
+      <Source>Enter the house</Source>
+      <Dest>Войти в дом</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="2" idMax="12">QUST:NNAM</REC>
+      <Source>Sleep in Bed.</Source>
+      <Dest>Лечь в кровать </Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="3" idMax="12">QUST:NNAM</REC>
+      <Source>Explore the Cave</Source>
+      <Dest>Исследовать пещеру</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="4" idMax="12">QUST:NNAM</REC>
+      <Source>Solve the Note</Source>
+      <Dest>Расшифровать записку </Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="5" idMax="12">QUST:NNAM</REC>
+      <Source>Find Violet&apos;s first item</Source>
+      <Dest>Найти первую вещь Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="6" idMax="12">QUST:NNAM</REC>
+      <Source>Find Violet&apos;s second item</Source>
+      <Dest>Найти вторую вещь Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="7" idMax="12">QUST:NNAM</REC>
+      <Source>Find Violet&apos;s third item</Source>
+      <Dest>Найти третью вещь Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="8" idMax="12">QUST:NNAM</REC>
+      <Source>Find Violet&apos;s fourth item</Source>
+      <Dest>Найти четвертую вещь Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="9" idMax="12">QUST:NNAM</REC>
+      <Source>Place Items in Chest</Source>
+      <Dest>Положить вещи в сундук</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="10" idMax="12">QUST:NNAM</REC>
+      <Source>Defeat the Dream Weaver</Source>
+      <Dest>Победить Ткача Снов</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="11" idMax="12">QUST:NNAM</REC>
+      <Source>Collect the Dream Weaver&apos;s Item</Source>
+      <Dest>Забрать трофей Ткача Снов</Dest>
+    </String>
+    <String List="0">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="12" idMax="12">QUST:NNAM</REC>
+      <Source>Read Violet&apos;s Final Note</Source>
+      <Dest>Прочитать последнюю записку Вайолет</Dest>
+    </String>
+    <String List="0">
+      <EDID>DialogueRoriksteadBritteSisselScene1</EDID>
+      <REC>QUST:FULL</REC>
+      <Source>Riverwood test scene</Source>
+      <Dest>Тестовая сцена в Ривервуде </Dest>
+    </String>
+    <String List="0">
+      <EDID>BYOHRelationshipAdoptable</EDID>
+      <REC>QUST:NNAM</REC>
+      <Source>Speak with Constance Michel about Adoption</Source>
+      <Dest>Поговорить с Констанцией Мишель об усыновлении </Dest>
+    </String>
+    <String List="0">
+      <EDID>MyPlayerHouseLocation</EDID>
+      <REC>LCTN:FULL</REC>
+      <Source>TheShack</Source>
+      <Dest>Хижина</Dest>
+    </String>
+    <String List="0">
+      <EDID>RoriksteadLemkilsFarmLocation</EDID>
+      <REC>LCTN:FULL</REC>
+      <Source>Lemkil&apos;s Farmhouse</Source>
+      <Dest>Фермерский дом Лемкила</Dest>
+    </String>
+    <String List="0">
+      <EDID>AbandonedPrisonLocation</EDID>
+      <REC>LCTN:FULL</REC>
+      <Source>Abandoned Prison</Source>
+      <Dest>Заброшенная тюрьма </Dest>
+    </String>
+    <String List="1">
+      <EDID>01_RiddleNoteDUPLICATE001</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+Beneath the Inn where travelers rest,
+The cellar sleeps in winters breast.
+No flame can reach its buried stone,
+Where snow has claimed the casks as throne.
+
+The wind remembers, soft and low,
+The names of those who dreamed below.
+The snow forgets, the stone does not—
+What warmth once lived, it long forgot.
+
+73525
+47408</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+Под крышей хижины одной,
+Где путник обретёт покой,
+В объятьях стужи погреб спит,
+Во мраке тьмы зимой укрыт.
+
+И не пробьётся свет огня
+Сквозь скрытый мёртвый сон,
+Где снег - хозяин бытия
+Укрыл бочки как трон.
+
+Холодный мягкий ветерок
+Мне имя путника шепнёт.
+Он помнит всех, кто здесь до нас
+Дремал под крышей в тёмный час.
+
+Суровый снег забывчив, но
+Булыжник помнит хорошо
+Ту жизнь, согретую теплом,
+Что нынче видит вечный сон.
+
+
+73525
+47408</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_RiddleNoteDUPLICATE002</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+Thank you for finding what was taken.
+I no longer wander between dreams.
+My things are home now, and so am I.
+
+Dont feel sorry.
+The dream ends for everyone
+mine just ended first.</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+Спасибо, что нашел украденное. 
+Я больше не блуждаю во снах. 
+Мои вещи дома, и я с ними. 
+
+Не жалей меня.
+Рано или поздно все перестают грезить,
+просто я тебя опередила. 
+</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_RiddleNote</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+Violets lost items
+
+1. A soft friend once kept her safe through the night,
+Now lies where the fire no longer gives light.
+
+2. A bloom she once picked when the morning was fair,
+Now withers in shadow, find it, if you dare.
+
+3. Words once whispered from pages she read,
+Now rest in the dust where her dreams have fled.
+
+4. The last of her treasures, cold and small,
+Waits in the dark, her secret, her skull.</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+
+Утраченные вещи Вайолет
+
+1. Милый друг, защищавший ее по ночам, 
+Ждет там, где свет не доступен очам. 
+
+2. На заре сорвала цветок - на закате опасть успел. 
+Увядший цветок отыщи, если смел.
+
+3. Слова, что шептали страницы в тиши,
+Покоятся в пыли – ушли ее сны. 
+
+4. Хладная малость – последний трофей,
+Во мраке хранится он: череп, секрет ее дней.
+</Dest>
+    </String>
+    <String List="1">
+      <EDID>MS09LetterDUPLICATE002</EDID>
+      <REC>BOOK:DESC</REC>
+      <Source>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+Jon,
+
+I know it&apos;s hard, but please. Try and be patient. We must keep to ourselves for now. You know that both of our families would react so very badly if they knew... if they even suspected.
+
+There will be a time when we don&apos;t need to hide. I promise you that. Someday they will understand.
+
+-O
+</Source>
+      <Dest>&lt;font face=&quot;$HandwrittenFont&quot;&gt;
+Йон,
+
+Пожалуйста, прояви терпение. Я знаю, это трудно. Мы должны держаться особняком. Ты же знаешь, как отреагировали бы наши родные, если бы узнали… если бы в их души закралось подозрение. 
+
+Придет день, когда нам не нужно будет скрываться, обещаю. Когда-нибудь они поймут.
+
+-О
+
+</Dest>
+    </String>
+    <String List="1">
+      <EDID>02_PuzzleQuest</EDID>
+      <REC id="0" idMax="3">QUST:CNAM</REC>
+      <Source>Enter house</Source>
+      <Dest>Войти в дом</Dest>
+    </String>
+    <String List="1">
+      <EDID>02_PuzzleQuest</EDID>
+      <REC id="1" idMax="3">QUST:CNAM</REC>
+      <Source>Go to sleep.</Source>
+      <Dest>Пойти спать</Dest>
+    </String>
+    <String List="1">
+      <EDID>02_PuzzleQuest</EDID>
+      <REC id="2" idMax="3">QUST:CNAM</REC>
+      <Source>Sleep in bed.</Source>
+      <Dest>Лечь в кровать </Dest>
+    </String>
+    <String List="1">
+      <EDID>02_PuzzleQuest</EDID>
+      <REC id="3" idMax="3">QUST:CNAM</REC>
+      <Source>Say goodbye</Source>
+      <Dest>Попрощаться</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="0" idMax="13">QUST:CNAM</REC>
+      <Source>Speak to Violet</Source>
+      <Dest>Поговорить с Вайолет</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="1" idMax="13">QUST:CNAM</REC>
+      <Source>Enter house</Source>
+      <Dest>Войти в дом</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="2" idMax="13">QUST:CNAM</REC>
+      <Source>Sleep in bed.</Source>
+      <Dest>Лечь в кровать </Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="3" idMax="13">QUST:CNAM</REC>
+      <Source>Explore the cave</Source>
+      <Dest>Исследовать пещеру</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="4" idMax="13">QUST:CNAM</REC>
+      <Source>Read the Note</Source>
+      <Dest>Прочитать записку</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="5" idMax="13">QUST:CNAM</REC>
+      <Source>Find Violet&apos;s first item</Source>
+      <Dest>Найти первую вещь Вайолет</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="6" idMax="13">QUST:CNAM</REC>
+      <Source>Find Violet&apos;s second item</Source>
+      <Dest>Найти вторую вещь Вайолет</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="7" idMax="13">QUST:CNAM</REC>
+      <Source>Find Violet&apos;s third item</Source>
+      <Dest>Найти третью вещь Вайолет</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="8" idMax="13">QUST:CNAM</REC>
+      <Source>Find Violet&apos;s fourth item</Source>
+      <Dest>Найти четвертую вещь Вайолет</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="9" idMax="13">QUST:CNAM</REC>
+      <Source>Place items in chest</Source>
+      <Dest>Положить вещи в сундук</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="10" idMax="13">QUST:CNAM</REC>
+      <Source>Defeat the Dream Weaver</Source>
+      <Dest>Победить Ткача Снов</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="11" idMax="13">QUST:CNAM</REC>
+      <Source>Collect the Dream Walkers</Source>
+      <Dest>Забрать сноходы </Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="12" idMax="13">QUST:CNAM</REC>
+      <Source>Read Violet&apos;s FInal Note</Source>
+      <Dest>Прочитать последнюю записку Вайолет</Dest>
+    </String>
+    <String List="1">
+      <EDID>01_MyQuestGreeting</EDID>
+      <REC id="13" idMax="13">QUST:CNAM</REC>
+      <Source>Violet is dead.</Source>
+      <Dest>Вайолет мертва.</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0A121AE0]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>You arent suppose to be here..</Source>
+      <Dest>Тебя здесь быть не должно… </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0A15E6EA]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No one ever asks that anymore.</Source>
+      <Dest>Об этом никогда не спрашивают. </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0A15E6EC]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Youll have to see it for yourself... inside.</Source>
+      <Dest>Ты сам в этом убедишься… внутри. </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0A15E6EE]</EDID>
+      <REC id="0" idMax="1">INFO:NAM1</REC>
+      <Source>No dream ever is. But I hope you wake up.</Source>
+      <Dest>Со снами всегда так. Надеюсь, ты проснешься.</Dest>
+    </String>
+    <String List="2">
+      <EDID>[0A15E6EE]</EDID>
+      <REC id="1" idMax="1">INFO:NAM1</REC>
+      <Source>Good luck, and please bring back what I lost.</Source>
+      <Dest>Пожалуйста, верни то, что я потеряла. Удачи. </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0A1D81AF]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>Inside my dream. Im still there</Source>
+      <Dest>Я все еще там. В моем сне. </Dest>
+    </String>
+    <String List="2">
+      <EDID>[0A1D81B1]</EDID>
+      <REC>INFO:NAM1</REC>
+      <Source>No dream ever is. But I hope you wake up.</Source>
+      <Dest>Со снами всегда так. Надеюсь, ты проснешься.</Dest>
+    </String>
+  </Content>
+</SSTXMLRessources>
