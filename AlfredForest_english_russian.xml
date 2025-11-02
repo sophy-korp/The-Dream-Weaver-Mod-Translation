@@ -17,7 +17,7 @@
       <EDID>DreamBed</EDID>
       <REC>ACTI:RNAM</REC>
       <Source>Enter Dream</Source>
-      <Dest>Войти в грёзу</Dest>
+      <Dest>Войти в сон</Dest>
     </String>
     <String List="0">
       <EDID>DreamNecklace</EDID>
@@ -29,7 +29,7 @@
       <EDID>DreamQuestBook</EDID>
       <REC>BOOK:FULL</REC>
       <Source>Dream Journal</Source>
-      <Dest>Дневник грёз</Dest>
+      <Dest>Дневник снов</Dest>
     </String>
     <String List="0">
       <EDID>Book0WolfQueenVDUPLICATE004</EDID>
@@ -596,4 +596,5 @@ Potema handed her brother the letter and left the room. For a few moments, out i
       <Dest>Я не знаю, господин. Я хотел есть, но есть было нечего. Так что я решил вздремнуть. А потом проснулся в этом месте... Совсем один.</Dest>
     </String>
   </Content>
+
 </SSTXMLRessources>
